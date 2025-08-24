@@ -1,0 +1,347 @@
+{
+  "language_detection": {
+    "auto_detect": true,
+    "priority_order": [
+      "typescript",
+      "javascript", 
+      "python",
+      "java",
+      "go",
+      "csharp",
+      "rust",
+      "cpp"
+    ]
+  },
+  "supported_languages": {
+    "javascript": {
+      "name": "JavaScript",
+      "extensions": [".js", ".mjs", ".cjs"],
+      "project_files": ["package.json", "npm-shrinkwrap.json"],
+      "frameworks": {
+        "node": {
+          "name": "Node.js",
+          "default": true,
+          "package_manager": "npm",
+          "testing_framework": "jest",
+          "linting": "eslint"
+        },
+        "express": {
+          "name": "Express.js",
+          "package_manager": "npm",
+          "testing_framework": "mocha",
+          "orm": "sequelize"
+        }
+      }
+    },
+    "typescript": {
+      "name": "TypeScript", 
+      "extensions": [".ts", ".tsx"],
+      "project_files": ["tsconfig.json", "package.json"],
+      "frameworks": {
+        "node": {
+          "name": "Node.js + TypeScript",
+          "default": true,
+          "package_manager": "npm",
+          "testing_framework": "jest",
+          "linting": "eslint"
+        },
+        "react": {
+          "name": "React + TypeScript",
+          "package_manager": "npm",
+          "testing_framework": "react-testing-library",
+          "bundler": "webpack"
+        },
+        "vue": {
+          "name": "Vue.js + TypeScript",
+          "package_manager": "npm",
+          "testing_framework": "vue-test-utils",
+          "bundler": "vite"
+        }
+      }
+    },
+    "python": {
+      "name": "Python",
+      "extensions": [".py", ".pyw"],
+      "project_files": ["requirements.txt", "pyproject.toml", "setup.py", "Pipfile"],
+      "frameworks": {
+        "fastapi": {
+          "name": "FastAPI",
+          "default": true,
+          "package_manager": "pip",
+          "testing_framework": "pytest",
+          "orm": "sqlalchemy",
+          "async": true
+        },
+        "django": {
+          "name": "Django",
+          "package_manager": "pip",
+          "testing_framework": "pytest-django",
+          "orm": "django-orm"
+        },
+        "flask": {
+          "name": "Flask",
+          "package_manager": "pip", 
+          "testing_framework": "pytest",
+          "orm": "sqlalchemy"
+        }
+      }
+    },
+    "java": {
+      "name": "Java",
+      "extensions": [".java"],
+      "project_files": ["pom.xml", "build.gradle", "build.gradle.kts"],
+      "frameworks": {
+        "spring-boot": {
+          "name": "Spring Boot",
+          "default": true,
+          "build_tool": "maven",
+          "testing_framework": "junit5",
+          "orm": "jpa"
+        },
+        "quarkus": {
+          "name": "Quarkus",
+          "build_tool": "maven",
+          "testing_framework": "junit5",
+          "native": true
+        }
+      }
+    },
+    "go": {
+      "name": "Go",
+      "extensions": [".go"],
+      "project_files": ["go.mod", "go.sum"],
+      "frameworks": {
+        "gin": {
+          "name": "Gin",
+          "default": true,
+          "package_manager": "go mod",
+          "testing_framework": "go test",
+          "orm": "gorm"
+        },
+        "fiber": {
+          "name": "Fiber",
+          "package_manager": "go mod",
+          "testing_framework": "go test",
+          "performance": "high"
+        },
+        "echo": {
+          "name": "Echo",
+          "package_manager": "go mod",
+          "testing_framework": "go test",
+          "middleware": "rich"
+        }
+      }
+    },
+    "csharp": {
+      "name": "C#",
+      "extensions": [".cs"],
+      "project_files": ["*.csproj", "*.sln", "global.json"],
+      "frameworks": {
+        "dotnet": {
+          "name": ".NET",
+          "default": true,
+          "package_manager": "nuget",
+          "testing_framework": "xunit",
+          "orm": "entity-framework"
+        },
+        "aspnet": {
+          "name": "ASP.NET Core",
+          "package_manager": "nuget",
+          "testing_framework": "mstest",
+          "web": true
+        }
+      }
+    },
+    "rust": {
+      "name": "Rust",
+      "extensions": [".rs"],
+      "project_files": ["Cargo.toml", "Cargo.lock"],
+      "frameworks": {
+        "axum": {
+          "name": "Axum",
+          "default": true,
+          "package_manager": "cargo",
+          "testing_framework": "cargo test",
+          "async": true
+        },
+        "actix": {
+          "name": "Actix Web",
+          "package_manager": "cargo",
+          "testing_framework": "cargo test",
+          "performance": "high"
+        }
+      }
+    },
+    "cpp": {
+      "name": "C++",
+      "extensions": [".cpp", ".cc", ".cxx", ".c++", ".h", ".hpp"],
+      "project_files": ["CMakeLists.txt", "Makefile", "conanfile.txt"],
+      "frameworks": {
+        "cmake": {
+          "name": "CMake",
+          "default": true,
+          "build_system": "cmake",
+          "testing_framework": "gtest",
+          "package_manager": "conan"
+        },
+        "make": {
+          "name": "Make",
+          "build_system": "make",
+          "testing_framework": "catch2"
+        }
+      }
+    },
+    "php": {
+      "name": "PHP",
+      "extensions": [".php"],
+      "project_files": ["composer.json", "composer.lock"],
+      "frameworks": {
+        "laravel": {
+          "name": "Laravel",
+          "default": true,
+          "package_manager": "composer",
+          "testing_framework": "phpunit",
+          "orm": "eloquent"
+        },
+        "symfony": {
+          "name": "Symfony",
+          "package_manager": "composer",
+          "testing_framework": "phpunit",
+          "orm": "doctrine"
+        }
+      }
+    },
+    "ruby": {
+      "name": "Ruby",
+      "extensions": [".rb"],
+      "project_files": ["Gemfile", "Gemfile.lock"],
+      "frameworks": {
+        "rails": {
+          "name": "Ruby on Rails",
+          "default": true,
+          "package_manager": "bundler",
+          "testing_framework": "rspec",
+          "orm": "active-record"
+        },
+        "sinatra": {
+          "name": "Sinatra",
+          "package_manager": "bundler",
+          "testing_framework": "rspec"
+        }
+      }
+    }
+  },
+  "quality_standards": {
+    "code_coverage": {
+      "minimum": 80,
+      "target": 85,
+      "excellent": 90
+    },
+    "code_complexity": {
+      "max_cyclomatic": 10,
+      "max_nesting": 4
+    },
+    "security": {
+      "scan_dependencies": true,
+      "check_vulnerabilities": true,
+      "enforce_https": true
+    },
+    "performance": {
+      "max_response_time": "200ms",
+      "max_memory_usage": "512MB",
+      "max_cpu_usage": "80%"
+    }
+  },
+  "development_tools": {
+    "javascript": {
+      "linters": ["eslint", "jshint"],
+      "formatters": ["prettier"],
+      "bundlers": ["webpack", "rollup", "vite"],
+      "test_runners": ["jest", "mocha", "vitest"]
+    },
+    "typescript": {
+      "linters": ["eslint", "tslint"],
+      "formatters": ["prettier"],
+      "bundlers": ["webpack", "rollup", "vite"],
+      "test_runners": ["jest", "vitest"]
+    },
+    "python": {
+      "linters": ["pylint", "flake8", "ruff"],
+      "formatters": ["black", "autopep8"],
+      "type_checkers": ["mypy", "pyright"],
+      "test_runners": ["pytest", "unittest"]
+    },
+    "java": {
+      "linters": ["checkstyle", "spotbugs", "pmd"],
+      "formatters": ["google-java-format"],
+      "build_tools": ["maven", "gradle"],
+      "test_runners": ["junit5", "testng"]
+    },
+    "go": {
+      "linters": ["golangci-lint", "go vet"],
+      "formatters": ["gofmt", "goimports"],
+      "build_tools": ["go build"],
+      "test_runners": ["go test"]
+    },
+    "csharp": {
+      "linters": ["stylecop", "fxcop"],
+      "formatters": ["dotnet format"],
+      "build_tools": ["dotnet build"],
+      "test_runners": ["dotnet test"]
+    },
+    "rust": {
+      "linters": ["clippy"],
+      "formatters": ["rustfmt"],
+      "build_tools": ["cargo"],
+      "test_runners": ["cargo test"]
+    },
+    "cpp": {
+      "linters": ["cppcheck", "clang-tidy"],
+      "formatters": ["clang-format"],
+      "build_tools": ["cmake", "make"],
+      "test_runners": ["gtest", "catch2"]
+    }
+  },
+  "project_templates": {
+    "web_api": {
+      "description": "RESTful API服务",
+      "recommended_languages": ["typescript", "java", "go", "python"],
+      "features": ["authentication", "database", "validation", "documentation"]
+    },
+    "web_app": {
+      "description": "全栈Web应用",
+      "recommended_languages": ["typescript", "javascript"],
+      "features": ["frontend", "backend", "database", "authentication"]
+    },
+    "microservice": {
+      "description": "微服务架构",
+      "recommended_languages": ["go", "java", "rust"],
+      "features": ["containerization", "service_discovery", "monitoring"]
+    },
+    "data_processing": {
+      "description": "数据处理应用",
+      "recommended_languages": ["python", "scala", "java"],
+      "features": ["batch_processing", "streaming", "analytics"]
+    },
+    "mobile_app": {
+      "description": "移动应用",
+      "recommended_languages": ["dart", "typescript"],
+      "features": ["cross_platform", "native_performance", "offline_support"]
+    },
+    "desktop_app": {
+      "description": "桌面应用",
+      "recommended_languages": ["csharp", "cpp", "rust"],
+      "features": ["native_ui", "system_integration", "performance"]
+    },
+    "game": {
+      "description": "游戏开发",
+      "recommended_languages": ["cpp", "csharp"],
+      "features": ["graphics", "physics", "multiplayer"]
+    },
+    "cli_tool": {
+      "description": "命令行工具",
+      "recommended_languages": ["go", "rust", "python"],
+      "features": ["cross_platform", "single_binary", "fast_startup"]
+    }
+  }
+}
